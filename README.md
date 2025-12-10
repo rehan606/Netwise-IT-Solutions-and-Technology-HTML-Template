@@ -21,7 +21,7 @@ A clean, modern and fully responsive HTML template designed for IT solution comp
 
 - 🏠 **Home Page – 1**
 - 🏠 **Home Page – 2**
-- 🧑‍💼 **About Page**
+- 🧑 **About Page**
 - ☎️ **Contact Page**
 - 🛠️ **Service Single Page**
 - 🛠️ **Service Details Page**
@@ -55,7 +55,7 @@ netwise-it-template/
 ├─ services-details.html
 ├─ project.html
 ├─ project-details.html
-├─ **assets**/
+├─ assets/
 │  ├─ CSS/
 │  │   └─ animate.min.css
 │  │   └─ bootstrap.min.css
